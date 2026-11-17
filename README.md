@@ -1,65 +1,81 @@
-# Hi there! <img src="https://media0.giphy.com/media/w1OBpBd7kJqHrJnJ13/giphy.gif?cid=6c09b952hegf537qoaf0014euhep8m5up90dddbn64eb9tlh&ep=v1_stickers_search&rid=giphy.gif&ct=s" width="35" />
+<div align="center">
 
-## Connect with me:
+<img src="assets/nazar_latko_header.gif" width="100%" alt="Nazar Latko - Terminal Banner" />
 
-<p align="left">
-<a href="https://linkedin.com/in/nazar-latko-571520303" target="blank" style="margin-right: 10px"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nazar-latko-571520303" height="25" width="25" /></a>
-<a href="https://t.me/Nazar1402" target="blank" style="margin-right: 10px"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/768px-Telegram_logo.svg.png" alt="@Nazar1402" height="25" width="25"/></a>
-<a href="https://instagram.com/_nl29._/" target="blank" style="margin-right: 10px"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_nl29._/" height="25" width="25" /></a>
-<a href="https://kaggle.com/nazarlatko" target="blank" style="margin-right: 10px"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="nazarlatko" height="25" width="25" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/nazar-latko/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="24" alt="LinkedIn" /></a>
+  <a href="https://t.me/Nazar1402" target="_blank"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" height="24" alt="Telegram" /></a>
+  <a href="mailto:crifh132@gmail.com"><img src="https://img.shields.io/badge/Email-crifh132%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" height="24" alt="Email" /></a>
+  <a href="https://kaggle.com/nazarlatko" target="_blank"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" height="24" alt="Kaggle" /></a>
 </p>
 
-## A little about me... <img src="https://i.gifer.com/origin/2d/2d4adaf81d4a24d3da1a5c93834e56b9_w200.gif" height=35>
+</div>
 
-I'm a Student🎓 <a href="https://kpi.ua/en">National Technical University of Ukraine “Igor Sikorsky Kyiv Polytechnic Institute”</a>. Applied Mathematics in field of Data Science. Motivated Python developer with a strong foundation in problem-solving, algorithm development, and data manipulation. Experienced in building and optimizing Python-based projects, text-processing applications. Eager to apply technical skills in data analysis, machine learning, and statistical modeling to transition into a Data Science role. Committed to continuous learning and developing expertise in data-driven decision making.
+```console
+nazar@workstation:~$ whoami
+nazar-latko
 
-## 🧾A Few Quick Facts
+nazar@workstation:~$ fastfetch --profile
+ nazar@workstation
+ ─────────────────────────────────────────────────────────
+ OS         Linux x86_64
+ Role       Data & AI/ML Engineer
+ Core       Autonomous AI Agents · LLM Pipelines · RAG
+ Focus      Task Queues · Cost Optimization · MLOps
+ Education  Applied Mathematics @ KPI (Igor Sikorsky)
+ Tools      Claude Code · Codex · Antigravity
+ Status     ● online, shipping production agent systems
 
-<ul>
-    <li>🌟I enjoy working on:
-    <ul>
-    <li> Machine Learning & Data Science
-    <li> NLP
-    <li> Frontend projects
-    </ul>
-    <li>😎 I love mathematics
-    <li>📙 Check out my <a href="https://linkedin.com/in/nazar-latko-571520303">Resume</a>
-    <li>⚽ Really like Football, Gym, Music, Games
-</ul>
+nazar@workstation:~$ █
+```
 
-## Languages
+### 🛠️ `$ cat ~/.config/tech_stack.env`
 
-<p align="left" > <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.scala-lang.org" target="_blank" rel="noreferrer"> </a> </p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="24" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="24" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" height="24" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-CC292B?style=flat-square&logo=sqlite&logoColor=white" height="24" alt="SQL" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" height="24" alt="Bash" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" height="24" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" height="24" alt="Claude" />
+  <img src="https://img.shields.io/badge/Gemini-8E75C2?style=flat-square&logo=googlegemini&logoColor=white" height="24" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Langfuse-000000?style=flat-square" height="24" alt="Langfuse" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" height="24" alt="Ollama" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" height="24" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" height="24" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="24" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" height="24" alt="NumPy" />
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" height="24" alt="MLflow" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" height="24" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" height="24" alt="Celery" />
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" height="24" alt="RabbitMQ" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" height="24" alt="Redis" />
+  <img src="https://img.shields.io/badge/BullMQ-FF4500?style=flat-square" height="24" alt="BullMQ" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" height="24" alt="Docker" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" height="24" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" height="24" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Qdrant-DC2626?style=flat-square" height="24" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square" height="24" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" height="24" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" height="24" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" height="24" alt="React" />
+  <img src="https://img.shields.io/badge/Remotion-0B84F3?style=flat-square" height="24" alt="Remotion" />
+</p>
 
-## Technologies
+### 🖥️ `$ cat ~/.config/environment.env`
 
-<p align="left" > <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/></code> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://numpy.org" target="_blank" rel="noreferrer"> <img src="https://neuraspike.com/wp-content/uploads/2020/11/thumbnail_numpy_tutorial_logo-neuraspike.png.png" alt="numpy" width="40" height="40"/> </a><a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scipy.org" target="_blank" rel="noreferrer"> <img src="https://static1.squarespace.com/static/6596dfc539fa52603ef8b8d4/t/66203ad288d27707d378464c/1704482169867/scipy%2Bpng%2BHQ.png?format=1500w" alt="scipy" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://matplotlib.org" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Matplotlib_icon.svg/2048px-Matplotlib_icon.svg.png" alt="matplotlib" width="40" height="40"/> </a> <a href="https://python-visualization.github.io/folium/latest/" target="_blank" rel="noreferrer"> <img src="https://python-visualization.github.io/folium/latest/_images/folium_logo.png" alt="folium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>       <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </a> <a href="https://www.tableau.com/" target="_blank" rel="noreferrer"><img src="https://logos-world.net/wp-content/uploads/2021/10/Tableau-Symbol.png" alt="tableau" width="60" height="60"/></a> </p>
-
-## Projects
-
-| 💻 **Technology** | 🚀 **Projects** |
-| - | - |
-| Python | [![Wine Review](https://img.shields.io/static/v1?label=&message=WineReviewML&color=000605&logo=github&logoColor=FFFFFF&labelColor=000605)](https://github.com/LatkoNazar/WineReviewML) [![Tic-tac-toe](https://img.shields.io/static/v1?label=&message=Tic-Tac-Toe&color=000605&logo=github&logoColor=FFFFFF&labelColor=000605)](https://github.com/LatkoNazar/Python/tree/main/Tic-tac-toe) [![Scrabble](https://img.shields.io/static/v1?label=&message=Scrabble&color=000605&logo=github&logoColor=FFFFFF&labelColor=000605)](https://github.com/LatkoNazar/Python/tree/main/Scrabble) [![Hangman](https://img.shields.io/static/v1?label=&message=Hangman&color=000605&logo=github&logoColor=FFFFFF&labelColor=000605)](https://github.com/LatkoNazar/Python/tree/main/Hangman) [![Game Statix](https://img.shields.io/static/v1?label=&message=GameStatix&color=000605&logo=github&logoColor=FFFFFF&labelColor=000605)](https://github.com/LatkoNazar/GameStatix) [![Level Me App](https://img.shields.io/static/v1?label=&message=LevelMeApp&color=000605&logo=github&logoColor=FFFFFF&labelColor=000605)](https://github.com/LatkoNazar/LevelMeApp) [![NLP_Hotline_Sentiment Analisys](https://img.shields.io/static/v1?label=&message=NLP_Hotline_SentimentAnalisys&color=000605&logo=github&logoColor=FFFFFF&labelColor=000605)](https://github.com/LatkoNazar/NLP_Hotline_SentimentAnalisys) |
-| JavaScript | [![Little Lemon Website](https://img.shields.io/static/v1?label=&message=LittleLemon&color=000605&logo=github&logoColor=FFFFFF&labelColor=000605)](https://github.com/LatkoNazar/little-lemon) |
-| C | [![Student Manager](https://img.shields.io/static/v1?label=&message=StudentManager&color=000605&logo=github&logoColor=FFFFFF&labelColor=000605)](https://github.com/LatkoNazar/C/tree/main/StudentManager) |
-
-#### Project Links
-
-<ul>
-<li><a href="https://winereview.streamlit.app/">Wine Review (Data Science & ML)</a>
-<li><a href="tubular-cascaron-779d20.netlify.app">Little Lemon Restaurant</a>
-</ul>
-
-## 🖥️ My Setup
-
-<img src="https://img.shields.io/badge/Windows-555555.svg?&style=flat-square&logo=windows&logoColor=0078D6"> <img src="https://img.shields.io/badge/Chrome-555555.svg?&style=flat-square&logo=google-chrome&logoColor=FABC0C"> <img src="https://img.shields.io/badge/VS Code-555555?style=flat-square&logo=visual-studio-code&logoColor=007ACC"> <img src="https://img.shields.io/badge/Terminal-555555.svg?&style=flat-square&logo=powershell&logoColor=white"> <img src="https://img.shields.io/badge/Jupyter-555555.svg?&style=flat-square&logo=jupyter&logoColor=F37626"> <img src="https://img.shields.io/badge/Spotify-555555.svg?&style=flat-square&logo=spotify&logoColor=1ED760">
-
-## My Github Stats:
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=latkonazar&theme=algolia" />
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=latkonazar&theme=algolia&layout=compact&langs_count=8&card_width=320" />
-</a>
-
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" height="24" alt="Linux" />
+  <img src="https://img.shields.io/badge/Terminal-4EAA25?style=flat-square&logo=gnubash&logoColor=white" height="24" alt="Terminal" />
+  <img src="https://img.shields.io/badge/Zed-000000?style=flat-square" height="24" alt="Zed" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square" height="24" alt="Cursor" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" height="24" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" height="24" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" height="24" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white" height="24" alt="Codex" />
+  <img src="https://img.shields.io/badge/Devin-000000?style=flat-square" height="24" alt="Devin" />
+  <img src="https://img.shields.io/badge/Perplexity-20B2AA?style=flat-square&logo=perplexity&logoColor=white" height="24" alt="Perplexity" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" height="24" alt="Git" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" height="24" alt="Jupyter" />
+</p>

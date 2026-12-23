@@ -19,7 +19,7 @@ My background is in applied mathematics at Igor Sikorsky Kyiv Polytechnic Instit
 
 ### `~/projects`
 
-**[PatchCore Dual](https://github.com/LatkoNazar/edge-anomaly-detection)** · [Try the demo](https://latkonazar.github.io/edge-anomaly-detection/) · [Read the paper](https://github.com/LatkoNazar/edge-anomaly-detection/blob/main/docs/paper.md)  
+**[PatchCore Dual](https://github.com/LatkoNazar/edge-anomaly-detection)** · [Try the demo](https://latkonazar.github.io/edge-anomaly-detection/) · [Read the paper](https://github.com/LatkoNazar/edge-anomaly-detection/blob/master/docs/paper.md)  
 Inspect a photo or webcam feed for manufacturing defects. The system highlights suspicious regions and switches between **15 product categories** on a single laptop.
 
 **[Name That LLM](https://github.com/LatkoNazar/name-that-llm)** · [Kaggle competition](https://www.kaggle.com/competitions/name-that-llm)  

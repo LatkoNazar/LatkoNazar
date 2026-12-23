@@ -1,37 +1,19 @@
-<div align="center">
+<img src="assets/profile.svg" width="100%" alt="Nazar Latko · Data and AI/ML Engineer · Applied Mathematics at KPI">
 
-<img src="assets/nazar_latko_header.gif" width="100%" alt="Nazar Latko - Terminal Banner" />
+<p align="center"><a href="https://www.linkedin.com/in/nazar-latko/"><img src="assets/LinkedIn.svg" width="24%" alt="LinkedIn · in/nazar-latko"></a><a href="https://t.me/Nazar1402"><img src="assets/Telegram.svg" width="24%" alt="Telegram · @Nazar1402"></a><a href="mailto:crifh132@gmail.com"><img src="assets/Email.svg" width="24%" alt="Email · crifh132@gmail.com"></a><a href="https://kaggle.com/nazarlatko"><img src="assets/Kaggle.svg" width="24%" alt="Kaggle · nazarlatko"></a></p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nazar-latko/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="24" alt="LinkedIn" /></a>
-  <a href="https://t.me/Nazar1402" target="_blank"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" height="24" alt="Telegram" /></a>
-  <a href="mailto:crifh132@gmail.com"><img src="https://img.shields.io/badge/Email-crifh132%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" height="24" alt="Email" /></a>
-  <a href="https://kaggle.com/nazarlatko" target="_blank"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" height="24" alt="Kaggle" /></a>
-</p>
+<img src="assets/projects.svg" width="100%" alt="Selected projects">
 
-</div>
+<a href="https://github.com/LatkoNazar/profanity-detection"><img width="100%" src="assets/profanity-detection.svg" alt="Speech Profanity Detector — Detect profanity in Ukrainian and Russian speech in real time."></a>
 
-## Nazar Latko · Data & AI/ML Engineer
+<a href="https://github.com/LatkoNazar/name-that-llm"><img width="100%" src="assets/name-that-llm.svg" alt="Name That LLM — Identify which of 18 language models wrote a text."></a>
 
-I build AI agents and the systems that run them, from retrieval pipelines to background workers. I’m especially interested in how to test an agent’s decisions and measure the cost of each task.
+<a href="https://github.com/LatkoNazar/edge-anomaly-detection"><img width="100%" src="assets/edge-anomaly-detection.svg" alt="PatchCore Dual — Detect visual defects across 15 product categories."></a>
 
-My background is in applied mathematics at Igor Sikorsky Kyiv Polytechnic Institute.
+<a href="https://github.com/LatkoNazar/agents-workflow"><img width="100%" src="assets/agents-workflow.svg" alt="Agents Workflow — Run coding agents in separate Git worktrees and containers."></a>
 
-### `~/projects`
+<a href="https://github.com/matveyola/nasa_field_shift"><img width="100%" src="assets/nasa_field_shift.svg" alt="Field Shift — Map soil moisture, track vegetation and plan crop rotations."></a>
 
-**[PatchCore Dual](https://github.com/LatkoNazar/edge-anomaly-detection)** · [Try the demo](https://latkonazar.github.io/edge-anomaly-detection/) · [Read the paper](https://github.com/LatkoNazar/edge-anomaly-detection/blob/master/docs/paper.md)  
-Inspect a photo or webcam feed for manufacturing defects. The system highlights suspicious regions and switches between **15 product categories** on a single laptop.
+<img src="assets/stack.svg" width="100%" alt="Tech stack. Machine learning — PyTorch · Transformers · scikit-learn · LightGBM · MLflow. LLMs &amp; agents — OpenAI · Claude · Gemini · Qwen · RAG · MCP · Langfuse. Data pipelines — dlt · dbt · Dagster · ClickHouse · Apache Superset. Storage — PostgreSQL · MongoDB · Redis · Qdrant · Amazon S3. Backend &amp; jobs — FastAPI · Celery · RabbitMQ · BullMQ · Docker · CI/CD. Web &amp; video — TypeScript · React · Next.js · Remotion · Lottie.">
 
-**[Name That LLM](https://github.com/LatkoNazar/name-that-llm)** · [Kaggle competition](https://www.kaggle.com/competitions/name-that-llm)  
-Which of **18 language models** wrote a given text? I combined writing style features with model embeddings and documented why cross-validation scores differed from the public leaderboard.
-
-**[Agents Workflow](https://github.com/LatkoNazar/agents-workflow)**  
-Share skills and project instructions across Claude Code, Codex and other coding agents. Git worktrees and Docker sandboxes keep parallel tasks isolated.
-
-### `~/stack`
-
-| Area | Tools |
-| --- | --- |
-| Agent systems | Python, TypeScript, FastAPI, Langfuse |
-| Machine learning | PyTorch, scikit-learn, pandas, MLflow |
-| Data & infrastructure | PostgreSQL, Redis, Celery, RabbitMQ, Docker, Linux |
+<img src="assets/footer.svg" width="100%" alt="Thanks for visiting.">

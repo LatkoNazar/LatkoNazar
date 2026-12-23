@@ -1,4 +1,4 @@
-<img src="assets/profile.svg" width="100%" alt="Nazar Latko · AI/ML Engineer · Applied Mathematics at KPI">
+<img src="assets/profile-ai-ml.svg" width="100%" alt="Nazar Latko · AI/ML Engineer · Applied Mathematics at KPI">
 
 <p align="center"><a href="https://www.linkedin.com/in/nazar-latko/"><img src="assets/LinkedIn.svg" width="24%" alt="LinkedIn · in/nazar-latko"></a><a href="https://t.me/Nazar1402"><img src="assets/Telegram.svg" width="24%" alt="Telegram · @Nazar1402"></a><a href="mailto:crifh132@gmail.com"><img src="assets/Email.svg" width="24%" alt="Email · crifh132@gmail.com"></a><a href="https://kaggle.com/nazarlatko"><img src="assets/Kaggle.svg" width="24%" alt="Kaggle · nazarlatko"></a></p>
 

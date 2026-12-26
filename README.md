@@ -6,6 +6,8 @@
 
 I study applied mathematics at KPI and build machine learning tools for speech, text and images. Here are some ways to try them.
 
+[Explore the demos and research notes](https://latkonazar.github.io/)
+
 - **Speech** — [Detect profanity in Ukrainian, Russian and Surzhyk](https://github.com/LatkoNazar/profanity-detection) on a CPU with ONNX.
 - **Natural language processing** — [Identify which of 18 LLMs wrote a text](https://github.com/LatkoNazar/name-that-llm) or [extract mountain names with character offsets](https://github.com/LatkoNazar/mountain-name-recognition).
 - **Computer vision** — [Inspect products for defects](https://github.com/LatkoNazar/edge-anomaly-detection), [match Sentinel-2 images across seasons](https://github.com/LatkoNazar/sentinel-2-image-matching) or [predict image rotation](https://github.com/LatkoNazar/ml_models).
